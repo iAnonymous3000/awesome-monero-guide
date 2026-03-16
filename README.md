@@ -34,9 +34,18 @@ Follow the wallet setup guide. Choose a strong password and **carefully write do
 Major cryptocurrency exchanges like [Kraken](https://www.kraken.com/) and [Binance](https://www.binance.com/) allow direct purchases of XMR with USD, BTC, EUR, and other currencies. These require account registration with varying levels of Know Your Customer (KYC) identification. Consider privacy implications as exchange KYC affects anonymity.
 
 ### Peer-to-Peer Platforms
-Decentralized peer-to-peer platforms like [LocalMonero](https://localmonero.co/) allow arranging trades between buyers and sellers. Payment methods include cash, money transfers, and even gift cards. Transactions done in-person or by shipping cash carry minimal identity exposure.  
+Decentralized peer-to-peer platforms allow arranging trades between buyers and sellers. Payment methods include cash, money transfers, and gift cards. Transactions done in-person or by shipping cash carry minimal identity exposure.
 
-Other P2P platforms are [Bisq](https://bisq.network/) (requires BTC) and [OpenBazaar](https://openbazaar.org/). Carefully vet trading partners and take precautions before sending irreversible payments.
+> **Note:** [LocalMonero](https://localmonero.co/) shut down in May 2024 and [AgoraDesk](https://agoradesk.com/) in November 2024.
+
+Current P2P options:
+
+- **[RetosSwap](https://retoswap.com)** / **[DawnSwap](https://dawnswap.net)** - Haveno-based DEX for XMR↔fiat and XMR↔BTC trading with escrow
+- **[XMRBazaar](https://xmrbazaar.com)** - Classifieds-style P2P marketplace for XMR trades
+- **[Bisq](https://bisq.network/)** - Decentralized exchange (requires BTC as collateral)
+- **[arnoldnakamura](https://arnoldnakamura.codeberg.page/)** - Experienced P2P trader: XMR↔EUR via Cash by Mail (EU-wide) or Face-to-Face (SW Germany). 683 trades, 454 partners, 100% feedback (formerly chingchongfalung on LocalMonero/AgoraDesk). Contact: Telegram @arnoldnakamura.
+
+Carefully vet trading partners and take precautions before sending irreversible payments.
 
 ### Earn Monero
 Alternatively, you can obtain Monero by participating in the community:
