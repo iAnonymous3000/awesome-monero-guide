@@ -33,6 +33,8 @@ Follow the wallet setup guide. Choose a strong password and **carefully write do
 ### Exchanges
 Major cryptocurrency exchanges like [Kraken](https://www.kraken.com/) and [Binance](https://www.binance.com/) allow direct purchases of XMR with USD, BTC, EUR, and other currencies. These require account registration with varying levels of Know Your Customer (KYC) identification. Consider privacy implications as exchange KYC affects anonymity.
 
+For a simpler alternative, [BitcoinVN](https://bitcoinvn.io) offers non-custodial instant swaps — convert fiat or other cryptocurrencies to XMR without maintaining an account balance. Operating since 2014, it supports direct BTC-to-XMR and other crypto-to-XMR conversions, making it a straightforward option for newcomers looking to acquire Monero quickly.
+
 ### Peer-to-Peer Platforms
 Decentralized peer-to-peer platforms like [LocalMonero](https://localmonero.co/) allow arranging trades between buyers and sellers. Payment methods include cash, money transfers, and even gift cards. Transactions done in-person or by shipping cash carry minimal identity exposure.  
 
