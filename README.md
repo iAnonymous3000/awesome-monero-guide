@@ -38,6 +38,11 @@ Decentralized peer-to-peer platforms like [LocalMonero](https://localmonero.co/)
 
 Other P2P platforms are [Bisq](https://bisq.network/) (requires BTC) and [OpenBazaar](https://openbazaar.org/). Carefully vet trading partners and take precautions before sending irreversible payments.
 
+### Swap Aggregators
+Swap aggregators route transactions through multiple exchange providers via a single interface, comparing rates automatically and forwarding funds to whichever provider offers the best execution. Unlike centralized exchanges, aggregators typically do not require account registration or identity verification on their own side, though the underlying provider may apply its own checks.
+
+[MoneroSwapper](https://moneroswapper.io) supports swaps between 1700+ cryptocurrencies and XMR. It offers a Tor onion service ([llh6wrygjmhqsho6wturufyfkmy5haej74jatknm4qvr7wb4v5bg6zad.onion](http://llh6wrygjmhqsho6wturufyfkmy5haej74jatknm4qvr7wb4v5bg6zad.onion)) and is available in 20 languages, with a 14-day transactional data retention policy. Other notable aggregators include [SimpleSwap](https://simpleswap.io/), [FixedFloat](https://fixedfloat.com/), and [ChangeNOW](https://changenow.io/), though their KYC behavior, onion availability, and supported coins vary. Always verify the destination provider's policies before initiating a swap.
+
 ### Earn Monero
 Alternatively, you can obtain Monero by participating in the community:
 
