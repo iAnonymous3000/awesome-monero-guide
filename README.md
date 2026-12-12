@@ -31,7 +31,7 @@ Follow the wallet setup guide. Choose a strong password and **carefully write do
 
 ## 3. Obtain Monero 
 ### Exchanges
-Major cryptocurrency exchanges like [Kraken](https://www.kraken.com/) and [Binance](https://www.binance.com/) allow direct purchases of XMR with USD, BTC, EUR, and other currencies. These require account registration with varying levels of Know Your Customer (KYC) identification. Consider privacy implications as exchange KYC affects anonymity.
+Major cryptocurrency exchanges like [Kraken](https://www.kraken.com/) and [Binance](https://www.binance.com/) allow direct purchases of XMR with USD, BTC, EUR, and other currencies. These require account registration with varying levels of Know Your Customer (KYC) identification. Consider privacy implications as exchange KYC affects anonymity. Which exchanges still list XMR changes by country, so check a current list such as [XMRList's where to buy Monero page](https://xmrlist.com/buy-monero) before signing up.
 
 ### Peer-to-Peer Platforms
 Decentralized peer-to-peer platforms like [LocalMonero](https://localmonero.co/) allow arranging trades between buyers and sellers. Payment methods include cash, money transfers, and even gift cards. Transactions done in-person or by shipping cash carry minimal identity exposure.  
